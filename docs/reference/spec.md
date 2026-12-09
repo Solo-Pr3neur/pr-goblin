@@ -1,3 +1,9 @@
+---
+type: reference
+title: Specification and status
+updated: 2026-11-19
+---
+
 # pr-goblin: specification and status
 
 Last updated 2026-11-19.
