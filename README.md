@@ -11,7 +11,7 @@ A plug-in module that turns a user's or tester's bug report into a proposed fix:
 
 It never merges. Every fix arrives as a pull request for a human to review, and your CI is the gate.
 
-> **Status: pre-release.** The parts are built and unit-tested, but the whole loop has not yet been run against a live tracker with a real coding agent. See [docs/SPEC.md](docs/SPEC.md) for exactly what is and is not verified.
+> **Status: pre-release.** The parts are built and unit-tested, but the whole loop has not yet been run against a live tracker with a real coding agent. See [docs/reference/spec.md](docs/reference/spec.md) for exactly what is and is not verified.
 
 ## The parts
 

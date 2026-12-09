@@ -1,3 +1,9 @@
+---
+type: reference
+title: Threat model
+updated: 2026-11-19
+---
+
 # Threat model
 
 pr-goblin lets text typed by a stranger travel all the way to a coding agent that holds write access to a repository. This document says what crosses each boundary, what stops abuse, and what is knowingly accepted. Update it when a mitigation changes.
