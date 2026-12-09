@@ -4,11 +4,11 @@
   "description": "Drop-in feedback and bug-capture widget with AI-powered triage",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Rumi-Shamz/pr-goblin.git",
+    "url": "git+https://github.com/Solo-Pr3neur/pr-goblin.git",
     "directory": "widget"
   },
-  "homepage": "https://github.com/Rumi-Shamz/pr-goblin#intake-and-widget",
-  "bugs": "https://github.com/Rumi-Shamz/pr-goblin/issues",
+  "homepage": "https://github.com/Solo-Pr3neur/pr-goblin#intake-and-widget",
+  "bugs": "https://github.com/Solo-Pr3neur/pr-goblin/issues",
   "type": "module",
   "main": "./dist/pr-goblin.umd.js",
   "module": "./dist/pr-goblin.es.js",

@@ -29,7 +29,7 @@ jobs:
       - name: Get pr-goblin
         uses: actions/checkout@v4
         with:
-          repository: Rumi-Shamz/pr-goblin
+          repository: Solo-Pr3neur/pr-goblin
           # v0 follows the latest 0.x release. Pin an exact release (v0.1.0) or a
           # commit SHA to upgrade only when you choose. Never use main: it would
           # run unreleased code with write access to your repo.
