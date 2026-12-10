@@ -1,7 +1,7 @@
 ---
 type: reference
 title: pr-goblin docs map
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # pr-goblin docs
 
@@ -24,5 +24,6 @@ Plans, handoffs, reviews and one-off checklists: [work/](work/), newest first. E
 the Friday sweep folds lasting facts into Reference or a decision and deletes it.
 
 ## Exempt
-Folders owned by tools or read by code, skipped by the docs check:
+Folders owned by tools or read by code, and legal files, skipped by the docs check:
 - `runner/skills/`: skill files the runner loads at runtime
+- `NOTICE.md`: third-party attribution next to `LICENSE` (linked from `LICENSE` and the README)
