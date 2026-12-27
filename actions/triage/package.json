@@ -1,6 +1,7 @@
 {
   "name": "pr-goblin-triage",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "build": "ncc build index.mjs -o dist --license licenses.txt",
